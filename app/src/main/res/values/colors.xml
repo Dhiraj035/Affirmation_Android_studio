@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_dark_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_dark_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_dark_background">#1C1B1F</color>
+
+    <color name="md_theme_light_surfaceVariant">#E7E0EC</color>
+    <color name="md_theme_light_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_light_background">#FFFBFE</color>
+</resources>
